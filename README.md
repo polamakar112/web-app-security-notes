@@ -1,6 +1,6 @@
 # web-app-security-notes
 
-Study notes and lab writeups from my web application security coursework at NTI (Penetration Testing and Application Security) and ITI (Cyber Security, 126 hours).
+Study notes from my web application security coursework at NTI (Penetration Testing and Application Security) and ITI (Cyber Security, 126 hours).
 
 I am a final-year cybersecurity student. This repository is what I am learning, written in my own words as I go. It is not a portfolio of professional engagements, and nothing in it was collected from a system I did not own or have written permission to test.
 
@@ -8,7 +8,7 @@ I am a final-year cybersecurity student. This repository is what I am learning, 
 
 ```
 notes/     one explainer per OWASP Top 10 (2021) category
-labs/      writeups of labs I actually ran in the courses
+labs/      writeups of labs I actually run in the courses (empty for now)
 ```
 
 The `notes/` files explain a category: what the flaw is, why it happens, how it is prevented, and a pointer to the OWASP page and a public example. They are explainers, not reports.
